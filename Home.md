@@ -1,1 +1,1 @@
-Welcome to the MTX wiki!!
+Welcome to the MTX wiki!
